@@ -1,0 +1,9 @@
+{
+    "Disease": "Diabetes",
+    "Model": "Logistic Regression",
+    "Accuracy": 0.7337662337662337,
+    "Precision": 0.6031746031746031,
+    "Recall": 0.7037037037037037,
+    "F1 Score": 0.6495726495726496,
+    "ROC AUC": 0.8248148148148148
+}

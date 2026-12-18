@@ -1,0 +1,4 @@
+Pregnancies,Glucose,BloodPressure,SkinThickness,Insulin,BMI,DiabetesPedigreeFunction,Age
+2,120,70,25,80,28.5,0.45,30
+5,150,80,30,100,33.2,0.62,45
+1,90,65,20,75,24.5,0.30,25
